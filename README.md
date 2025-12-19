@@ -25,18 +25,20 @@ The simulation is based on:
 
 Each layer is described by a 2×2 characteristic matrix:
 
-\[
-M = \begin{pmatrix}
-\cos(A) & \frac{i}{n}\sin(A) \\
+$$
+M =
+\begin{pmatrix}
+\cos(A) & \dfrac{i}{n}\sin(A) \\
 i n \sin(A) & \cos(A)
 \end{pmatrix}
-\]
+$$
 
 where:
 
-\[
-A = \frac{2\pi n d}{\lambda}
-\]
+$$
+A = \dfrac{2\pi n d}{\lambda}
+$$
+
 
 ## Code Structure
 
